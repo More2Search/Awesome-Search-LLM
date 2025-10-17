@@ -4,7 +4,7 @@
   <br> 
   
   [![arXiv](https://img.shields.io/badge/arXiv-AwesomeSearch-red)](https://arxiv.org/pdf/2510.09988)
-  [![Citation](https://img.shields.io/badge/citation-4-blue)](https://example.com/citations)
+  [![Citation](https://img.shields.io/badge/citation-0-blue)](https://example.com/citations)
   [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)  
 
 
