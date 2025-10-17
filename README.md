@@ -1616,10 +1616,10 @@ Your support will help expand and improve this repository!
 ## 📖 Citation
 If you find this project helpful in your research, please consider cite:
 ```bibtex
-@article{wei2025ai,
-  title={From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery},
-  author={Wei, Jiaqi and Yang, Yuejin and Zhang, Xiang and Chen, Yuhan and Zhuang, Xiang and Gao, Zhangyang and Zhou, Dongzhan and Wang, Guangshuai and Gao, Zhiqiang and Cao, Juntai and others},
-  journal={arXiv preprint arXiv:2508.14111},
+@article{wei2025unifying,
+  title={Unifying Tree Search Algorithm and Reward Design for LLM Reasoning: A Survey},
+  author={Wei, Jiaqi and Zhang, Xiang and Yang, Yuejin and Huang, Wenxuan and Cao, Juntai and Xu, Sheng and Zhuang, Xiang and Gao, Zhangyang and Abdul-Mageed, Muhammad and Lakshmanan, Laks VS and others},
+  journal={arXiv preprint arXiv:2510.09988},
   year={2025}
 }
 ```
@@ -1627,4 +1627,4 @@ If you find this project helpful in your research, please consider cite:
 
 <h2>🌟 Star History</h2>
 
-[![Star History Chart](https://api.star-history.com/svg?repos=AgenticScience/Awesome-Agent-Scientists&type=Date)](https://www.star-history.com/#AgenticScience/Awesome-Agent-Scientists&Date) 
+[![Star History Chart](https://api.star-history.com/svg?repos=More2Search/Awesome-Search-LLM&type=Date)](https://www.star-history.com/#More2Search/Awesome-Search-LLM&Date) 
